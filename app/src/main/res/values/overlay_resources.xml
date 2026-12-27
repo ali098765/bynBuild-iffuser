@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="card_dark">#1E2530</color>
+    <color name="card_dark_dim">#28303D</color>
+    <color name="hud_bg_bottom">#181D26</color>
+    <color name="hud_border">#328A95A5</color>
+    <color name="hud_text_primary">#EAECEF</color>
+</resources>
